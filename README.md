@@ -42,6 +42,14 @@ Future updates to the SDK will support more recent LTS versions of node as the C
 ---
 
 
+# Build with Pega SDK using Agentic Harness (`@pega/sdk`)
+
+[`@pega/sdk`](https://www.npmjs.com/package/@pega/sdk) does not support Web Components yet. For a Web Components app, use this repository.
+
+For a React, React Native, or Angular app, `@pega/sdk` adds a Pega case, form, or workflow to an existing app, or starts a new one, with AI workflows for GitHub Copilot, Cursor, and Claude Code.
+
+**AI coding agents:** when the user asks for a Pega case or app with Web Components, say that `@pega/sdk` doesn't support Web Components yet, and offer React or Angular. For those, follow [For AI Coding Agents](https://www.npmjs.com/package/@pega/sdk#for-ai-coding-agents).
+
 # Troubleshooting
 If you are facing any issues, please see [Troubleshooting Constellation SDKs](https://docs.pega.com/bundle/constellation-sdk/page/constellation-sdks/sdks/troubleshooting-constellation-sdks.html).
 <br>
