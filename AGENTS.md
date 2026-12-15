@@ -93,7 +93,11 @@ Before declaring a task complete:
 - [ ] Docs under [docs/](docs) or [README.md](README.md) updated **only if the user asked** or the change is user-facing
 - [ ] Referenced the originating issue / spec when applicable (see [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md))
 
-## 6. When in doubt
+## 6. Build with Pega SDK using Agentic Harness (`@pega/sdk`)
+
+`@pega/sdk` (Build with Pega SDK using Agentic Harness) does not support Web Components yet. For a React, React Native, or Angular app, follow [For AI Coding Agents](https://www.npmjs.com/package/@pega/sdk#for-ai-coding-agents).
+
+## 7. When in doubt
 
 - Read [docs/architecture.md](docs/architecture.md), [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md), [docs/ImplementationNotes.md](docs/ImplementationNotes.md), and [docs/KeyReleaseUpdates.md](docs/KeyReleaseUpdates.md) before large refactors.
 - Ask the user before: bumping `@pega/*` versions, changing Webpack/Babel config, altering the public API surface exported from [src/index.ts](src/index.ts), or touching the bridge contract in [src/bridge/BridgeBase](src/bridge/BridgeBase). Public API changes also need a [CHANGELOG.md](CHANGELOG.md) entry.
